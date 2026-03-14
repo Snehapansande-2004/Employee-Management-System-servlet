@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+         <form name="Login" id="login" method="" action="" class="" >
+            <label for="Username"> Username</label>
+            <input type="text" name="user_name" id="user_name" placeholder="Enter Username" required>
+            <br><br>
+            <label for="Password"> Password</label>
+            <input type="password" name="password" id="password" placeholder="Enter Password" required>
+            <br><br>
+
+             <input type="Submit" Name="submit" id="submit"  class="">
+         </form>
+    </div>
+    
+</body>
+</html>

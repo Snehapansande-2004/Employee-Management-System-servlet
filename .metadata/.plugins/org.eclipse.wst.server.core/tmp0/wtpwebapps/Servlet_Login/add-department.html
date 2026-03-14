@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Department - Employee Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Header -->
+        <header class="dashboard-header">
+            <h2>Employee Management System</h2>
+            <a href="dashboard.html" class="btn small-btn">Back</a>
+        </header>
+
+        <!-- Page Title -->
+        <section class="page-title">
+            <h1 class="center-title">Add Department</h1>
+        </section>
+
+        <!-- Form Box -->
+        <section class="department-box">
+
+            <form action="Add_Department_Servlet" method="post">
+
+                <div class="department-row">
+                    <label>Department Name</label>
+                    <input type="text" placeholder="Enter Department Name" name="departmentName" required>
+                </div>
+
+                <div class="department-row">
+                    <label>Designation In Department</label>
+                    <input type="text" placeholder="Enter Designation" name="desgination" required>
+                </div>
+
+                <div class="department-submit">
+                    <button type="submit" class="btn primary-btn">Submit</button>
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- Department List Table -->
+        <section class="table-section">
+
+            <table class="employee-table">
+                <thead>
+                    <tr>
+                        <th>Sr. No</th>
+                        <th>Department Name</th>
+                        <th>Designation in Department</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                </tbody>
+            </table>
+
+           <!--  <div class="table-submit">
+                <button class="btn secondary-btn">Submit Department List</button>
+            </div> -->
+
+        </section>
+
+        
+
+    </div>
+
+</body>
+</html>

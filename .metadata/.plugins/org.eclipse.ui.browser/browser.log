@@ -1,0 +1,162 @@
+
+Mar 12, 2026 18:53:39.08 NEW SESSION
+Mar 12, 2026 18:53:39.21 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 12, 2026 18:53:41.35 [9412:16872:0312/185341.347:ERROR:components\device_event_log\device_event_log_impl.cc:202] [18:53:41.347] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 12, 2026 18:53:42.11 [9412:9740:0312/185342.118:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 18:54:08.19 [9412:9740:0312/185408.191:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 18:55:07.59 [9412:9740:0312/185507.577:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 18:56:29.29 [9412:9740:0312/185629.296:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 19:00:02.64 [9412:9740:0312/190002.646:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 19:07:24.55 [9412:9740:0312/190724.557:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 19:11:42.51 [9412:9740:0312/191142.513:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Mar 12, 2026 19:40:21.77 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 12, 2026 19:40:24.13 [11756:10412:0312/194024.112:ERROR:components\device_event_log\device_event_log_impl.cc:202] [19:40:24.112] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 12, 2026 19:40:24.71 [11756:1096:0312/194024.707:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 19:40:50.50 [11756:1096:0312/194050.507:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 19:42:49.03 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 12, 2026 19:42:51.26 [9752:5188:0312/194251.260:ERROR:components\device_event_log\device_event_log_impl.cc:202] [19:42:51.257] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 12, 2026 19:42:51.61 [9752:11588:0312/194251.617:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 19:43:19.70 [9752:11588:0312/194319.707:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 19:44:11.58 [9752:11588:0312/194411.584:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 19:45:34.79 [9752:11588:0312/194534.788:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 19:49:08.00 [9752:11588:0312/194908.002:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+
+Mar 12, 2026 20:01:24.16 NEW SESSION
+Mar 12, 2026 20:01:24.34 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 12, 2026 20:01:26.76 [10676:12796:0312/200126.757:ERROR:components\device_event_log\device_event_log_impl.cc:202] [20:01:26.756] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 12, 2026 20:01:27.55 [10676:11924:0312/200127.550:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 20:01:55.62 [10676:11924:0312/200155.627:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 20:02:55.20 [10676:11924:0312/200255.201:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 20:04:42.43 [10676:11924:0312/200442.434:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 20:08:06.24 [10676:11924:0312/200806.245:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 20:10:10.35 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 12, 2026 20:10:12.71 [2884:14788:0312/201012.710:ERROR:components\device_event_log\device_event_log_impl.cc:202] [20:10:12.707] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 12, 2026 20:10:13.13 [2884:9800:0312/201013.133:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 20:14:08.46 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 12, 2026 20:14:10.93 [8496:17324:0312/201410.926:ERROR:components\device_event_log\device_event_log_impl.cc:202] [20:14:10.925] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 12, 2026 20:14:11.27 [8496:15212:0312/201411.272:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 20:20:11.53 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 12, 2026 20:20:13.84 [15020:8768:0312/202013.841:ERROR:components\device_event_log\device_event_log_impl.cc:202] [20:20:13.837] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 12, 2026 20:20:14.76 [15020:12796:0312/202014.768:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 20:22:19.84 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 12, 2026 20:22:22.38 [9528:1644:0312/202222.385:ERROR:components\device_event_log\device_event_log_impl.cc:202] [20:22:22.384] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 12, 2026 20:22:22.68 [9528:16320:0312/202222.687:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 20:25:05.31 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 12, 2026 20:25:07.58 [9680:9588:0312/202507.579:ERROR:components\device_event_log\device_event_log_impl.cc:202] [20:25:07.575] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 12, 2026 20:25:07.97 [9680:2564:0312/202507.976:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 20:27:17.06 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 12, 2026 20:27:20.14 [804:10772:0312/202720.143:ERROR:components\device_event_log\device_event_log_impl.cc:202] [20:27:20.141] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 12, 2026 20:27:20.51 [804:12264:0312/202720.519:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 20:50:40.80 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 12, 2026 20:50:43.12 [8692:12764:0312/205043.103:ERROR:components\device_event_log\device_event_log_impl.cc:202] [20:50:43.102] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 12, 2026 20:50:43.51 [8692:17316:0312/205043.511:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 20:51:07.52 [8692:17316:0312/205107.528:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 20:51:51.74 [8692:17316:0312/205151.743:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 20:52:09.46 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 12, 2026 20:52:12.68 [17640:17672:0312/205212.676:ERROR:components\device_event_log\device_event_log_impl.cc:202] [20:52:12.675] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 12, 2026 20:52:13.05 [17640:15188:0312/205213.049:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 20:52:52.55 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 12, 2026 20:52:55.79 [11228:17740:0312/205255.794:ERROR:components\device_event_log\device_event_log_impl.cc:202] [20:52:55.793] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 12, 2026 20:52:56.13 [11228:17604:0312/205256.137:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 20:53:16.66 [11228:17604:0312/205316.659:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 20:55:35.44 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 12, 2026 20:55:38.66 [17540:15356:0312/205538.658:ERROR:components\device_event_log\device_event_log_impl.cc:202] [20:55:38.657] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 12, 2026 20:55:39.01 [17540:2868:0312/205539.010:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+
+Mar 12, 2026 21:34:45.08 NEW SESSION
+Mar 12, 2026 21:34:45.15 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 12, 2026 21:34:47.60 [11016:6884:0312/213447.582:ERROR:components\device_event_log\device_event_log_impl.cc:202] [21:34:47.581] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 12, 2026 21:34:48.24 [11016:5164:0312/213448.249:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 21:35:17.56 [11016:5164:0312/213517.568:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 21:35:36.08 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 12, 2026 21:35:38.33 [1424:17204:0312/213538.331:ERROR:components\device_event_log\device_event_log_impl.cc:202] [21:35:38.330] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 12, 2026 21:35:38.69 [1424:10812:0312/213538.693:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 21:36:03.37 [1424:10812:0312/213603.371:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 21:36:44.15 [1424:10812:0312/213644.152:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 21:38:41.29 [1424:10812:0312/213841.297:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 21:41:31.31 [1424:10812:0312/214131.316:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+
+Mar 12, 2026 22:32:47.02 NEW SESSION
+Mar 12, 2026 22:32:47.06 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 12, 2026 22:32:50.14 [9280:14168:0312/223250.128:ERROR:components\device_event_log\device_event_log_impl.cc:202] [22:32:50.127] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 12, 2026 22:32:50.71 [9280:2212:0312/223250.710:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 22:33:18.55 [9280:2212:0312/223318.550:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 22:33:42.64 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 12, 2026 22:33:44.98 [15672:6764:0312/223344.985:ERROR:components\device_event_log\device_event_log_impl.cc:202] [22:33:44.985] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 12, 2026 22:33:45.35 [15672:16656:0312/223345.354:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 22:34:13.64 [15672:16656:0312/223413.643:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 22:35:07.11 [15672:16656:0312/223507.098:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 22:37:00.94 [15672:16656:0312/223700.939:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+Mar 12, 2026 22:40:46.57 [15672:16656:0312/224046.568:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+
+Mar 13, 2026 09:02:45.57 NEW SESSION
+Mar 13, 2026 09:02:45.60 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 13, 2026 09:02:48.40 [3620:8540:0313/090248.396:ERROR:components\device_event_log\device_event_log_impl.cc:202] [09:02:48.397] USB: usb_service_win.cc:104 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 13, 2026 09:02:49.08 [3620:6548:0313/090249.085:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Mar 13, 2026 09:03:16.36 [3620:6548:0313/090316.369:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Mar 13, 2026 09:04:11.82 [3620:6548:0313/090411.820:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+
+Mar 13, 2026 15:27:27.82 NEW SESSION
+Mar 13, 2026 15:27:28.17 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 13, 2026 15:27:28.21 [9752:6724:0313/152728.109:ERROR:components\signin\internal\identity_manager\account_info_fetcher_gaia.cc:67] OnGetTokenFailure: Invalid credentials (credentials rejected by server).
+Mar 13, 2026 15:27:30.25 [9752:6724:0313/152730.253:ERROR:components\device_event_log\device_event_log_impl.cc:202] [15:27:30.253] USB: usb_service_win.cc:104 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 13, 2026 15:27:30.74 [9752:2616:0313/152730.740:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Mar 13, 2026 15:36:20.14 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 13, 2026 15:36:22.50 [15896:16064:0313/153622.496:ERROR:components\device_event_log\device_event_log_impl.cc:202] [15:36:22.495] USB: usb_service_win.cc:104 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 13, 2026 15:36:22.85 [15896:5228:0313/153622.855:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Mar 13, 2026 15:37:50.31 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 13, 2026 15:37:53.44 [1208:13208:0313/153753.444:ERROR:components\device_event_log\device_event_log_impl.cc:202] [15:37:53.444] USB: usb_service_win.cc:104 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 13, 2026 15:37:53.77 [1208:14220:0313/153753.771:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Mar 13, 2026 15:38:21.68 [1208:14220:0313/153821.688:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Mar 13, 2026 15:39:17.08 [1208:14220:0313/153917.084:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Mar 13, 2026 15:41:11.62 [1208:14220:0313/154111.619:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+
+Mar 13, 2026 17:14:28.45 NEW SESSION
+Mar 13, 2026 17:14:28.90 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 13, 2026 17:14:31.99 [16884:16904:0313/171431.986:ERROR:components\device_event_log\device_event_log_impl.cc:202] [17:14:31.988] USB: usb_service_win.cc:104 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 13, 2026 17:14:32.93 [16884:13464:0313/171432.929:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+
+Mar 13, 2026 17:22:42.34 NEW SESSION
+Mar 13, 2026 17:22:42.83 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 13, 2026 17:22:44.58 [9520:8900:0313/172244.575:ERROR:components\device_event_log\device_event_log_impl.cc:202] [17:22:44.575] USB: usb_service_win.cc:104 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 13, 2026 17:22:44.92 [9520:16948:0313/172244.922:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Mar 13, 2026 17:29:56.02 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 13, 2026 17:29:58.38 [2780:4644:0313/172958.377:ERROR:components\device_event_log\device_event_log_impl.cc:202] [17:29:58.374] USB: usb_service_win.cc:104 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 13, 2026 17:29:58.77 [2780:13220:0313/172958.772:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Mar 13, 2026 17:30:23.68 [2780:13220:0313/173023.680:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Mar 13, 2026 17:31:12.51 [2780:13220:0313/173112.518:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Mar 13, 2026 17:32:48.50 [2780:13220:0313/173248.505:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Mar 13, 2026 17:36:15.88 [2780:13220:0313/173615.881:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Mar 13, 2026 17:45:20.35 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 13, 2026 17:45:23.41 [2924:6080:0313/174523.403:ERROR:components\device_event_log\device_event_log_impl.cc:202] [17:45:23.401] USB: usb_service_win.cc:104 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 13, 2026 17:45:24.13 [2924:4244:0313/174524.135:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+
+Mar 14, 2026 10:41:55.20 NEW SESSION
+Mar 14, 2026 10:41:55.50 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 14, 2026 10:41:57.57 [17376:2428:0314/104157.566:ERROR:components\device_event_log\device_event_log_impl.cc:202] [10:41:57.566] USB: usb_service_win.cc:104 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 14, 2026 10:41:58.15 [17376:372:0314/104158.153:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+Mar 14, 2026 10:41:59.65 [17376:2428:0314/104159.648:ERROR:components\policy\core\common\cloud\cloud_policy_service.cc:189] [policy_type=google/chrome/user] Failed to fetch policy: Client error: 2
+Mar 14, 2026 10:42:22.75 [17376:372:0314/104222.750:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+Mar 14, 2026 10:43:09.68 [17376:2428:0314/104309.686:ERROR:components\policy\core\common\cloud\cloud_policy_service.cc:189] [policy_type=google/chrome/user] Failed to fetch policy: Client error: 2
+Mar 14, 2026 10:43:09.68 [17376:2428:0314/104309.686:ERROR:chrome\browser\policy\cloud\fm_registration_token_uploader.cc:265] Upload failed for kUser scope, 585406161706 project: 2
+Mar 14, 2026 10:43:09.69 [17376:2428:0314/104309.687:ERROR:components\policy\core\common\cloud\cloud_policy_service.cc:189] [policy_type=google/chrome/user] Failed to fetch policy: Client error: 2
+Mar 14, 2026 10:43:09.69 [17376:2428:0314/104309.687:ERROR:chrome\browser\policy\cloud\fm_registration_token_uploader.cc:265] Upload failed for kUser scope, 245350905893 project: 2
+Mar 14, 2026 10:43:20.85 [17376:372:0314/104320.854:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+Mar 14, 2026 10:45:10.54 [17376:372:0314/104510.542:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+Mar 14, 2026 10:48:37.58 [17376:372:0314/104837.581:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+Mar 14, 2026 10:48:59.98 [17376:2428:0314/104859.982:ERROR:components\policy\core\common\cloud\cloud_policy_service.cc:189] [policy_type=google/chrome/user] Failed to fetch policy: Client error: 2
+Mar 14, 2026 10:48:59.98 [17376:2428:0314/104859.982:ERROR:chrome\browser\policy\cloud\fm_registration_token_uploader.cc:265] Upload failed for kUser scope, 585406161706 project: 2
+Mar 14, 2026 10:49:14.37 [17376:2428:0314/104914.371:ERROR:components\policy\core\common\cloud\cloud_policy_service.cc:189] [policy_type=google/chrome/user] Failed to fetch policy: Client error: 2
+Mar 14, 2026 10:49:14.37 [17376:2428:0314/104914.371:ERROR:chrome\browser\policy\cloud\fm_registration_token_uploader.cc:265] Upload failed for kUser scope, 245350905893 project: 2
+
+Mar 14, 2026 13:42:38.23 NEW SESSION
+Mar 14, 2026 13:42:38.27 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 14, 2026 13:42:41.16 [18012:11576:0314/134241.150:ERROR:components\device_event_log\device_event_log_impl.cc:202] [13:42:41.149] USB: usb_service_win.cc:104 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Mar 14, 2026 13:42:43.18 [18012:17732:0314/134243.181:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Mar 14, 2026 13:43:09.85 [18012:17732:0314/134309.848:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Mar 14, 2026 13:44:00.94 [18012:17732:0314/134400.938:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Mar 14, 2026 13:46:00.00 [18012:17732:0314/134600.001:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Mar 14, 2026 13:48:11.14 [18012:11576:0314/134811.145:ERROR:chrome\browser\ui\views\user_education\impl\browser_user_education_interface_impl.cc:154] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.
+Mar 14, 2026 13:48:57.13 [18012:17732:0314/134857.136:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Mar 14, 2026 13:50:19.80 [18012:11576:0314/135019.801:ERROR:chrome\browser\ui\views\user_education\impl\browser_user_education_interface_impl.cc:154] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.
+Mar 14, 2026 13:55:33.38 [18012:17732:0314/135533.386:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
